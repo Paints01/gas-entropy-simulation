@@ -1,6 +1,6 @@
 # Gas Entropy Simulation
 
-A molecular-dynamics simulation of an ideal gas expanding through a 2D container, built for the **Physics for Software Engineers** summary exercise at JCE (Lecture 8: entropy). The submitted version scored **92**, with full marks (20/20) for code quality and output products.
+A molecular-dynamics simulation of an ideal gas expanding through a 2D container.
 
 120 molecules start concentrated in the left quarter of a square box. Through elastic collisions they spread throughout the container, and the entropy of the gas rises toward its theoretical maximum — a direct numerical demonstration of the Second Law of Thermodynamics.
 
